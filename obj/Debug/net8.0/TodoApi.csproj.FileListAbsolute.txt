@@ -167,3 +167,4 @@
 /Users/user/TodoApi/obj/Debug/net8.0/TodoApi.pdb
 /Users/user/TodoApi/obj/Debug/net8.0/TodoApi.genruntimeconfig.cache
 /Users/user/TodoApi/obj/Debug/net8.0/ref/TodoApi.dll
+/Users/user/TodoApi/obj/Debug/net8.0/TodoApi.sourcelink.json
