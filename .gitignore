@@ -1,0 +1,38 @@
+# Ignore .NET build output folders
+[Bb]in/
+[Oo]bj/
+
+# Ignore Debug and Release folders (all frameworks)
+**/Debug/
+**/Release/
+**/x64/
+**/x86/
+**/ARM/
+**/ARM64/
+
+# Ignore .NET specific build artifacts
+*.user
+*.rsuser
+*.suo
+*.cache
+*.pdb
+*.log
+*.vspscc
+*.vssscc
+
+# Ignore generated AssemblyInfo files
+**/obj/**/AssemblyInfo.cs
+**/Debug/**/AssemblyInfo.cs
+**/Release/**/AssemblyInfo.cs
+
+# Ignore .NET intermediate build files
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# Ignore VS and JetBrains IDE folders
+.vs/
+.idea/
+
+# Optional: ignore global.json if not needed
+# global.json
